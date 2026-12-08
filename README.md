@@ -1,6 +1,6 @@
 # Omni-Novel-Editor
 
-Omni-Novel-Editor là tool local dành cho nhóm user Việt Nam để xử lý file Excel tiểu thuyết ngôn tình. App đọc từng row/chapter, dùng Gemini API để dịch hoặc hậu kiểm, rồi xuất lại file Excel giữ nguyên dữ liệu cũ và thêm một cột output tiếng Việt final.
+Omni-Novel-Editor (repo `Ngon_Tinh_Editor`) là ứng dụng Streamlit chạy trên máy cho người dịch và biên tập truyện ngôn tình Trung–Việt bằng Excel. Ứng dụng dùng Gemini API để dịch chương tiếng Trung hoặc hậu kiểm bản dịch Việt, rồi xuất tệp `.xlsx` mới, giữ dữ liệu gốc và thêm cột `Omni Final Vietnamese`.
 
 ## Tính năng MVP
 
